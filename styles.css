@@ -1,18 +1,18 @@
 body {
-    background-color: grey;
+    background-color: white;
     color: maroon;
     margin: 0;
     padding: 0;
 }
 
 body:hover {
-color: white
+color: black
 }
 p {
-    color:white
+    color:black
 }
 p:hover {
-    color:white
+    color:blue
 }
 a {
     color: maroon
